@@ -21,10 +21,12 @@ exp1_boolean_min.vcd	VCD waveform dump generated during simulation
 
 ## Verilog Program
 
+<img width="1920" height="1080" alt="verilog 1" src="https://github.com/user-attachments/assets/0ade4523-f96f-48ef-8045-9b8d808e8d38" />
 
 
 ## TestBench Program
 
+<img width="1920" height="1080" alt="testbench" src="https://github.com/user-attachments/assets/03682e35-e6f3-46ac-9ffb-3c0b33fcb659" />
 
 
 
@@ -76,7 +78,8 @@ o	F
 5.	Verify that F = 1 whenever B and D are equal.
 6.	Verify that F = 0 whenever B and D are different.
 The waveform should agree with the truth table.
- 
+ <img width="1920" height="1080" alt="scerrenshot" src="https://github.com/user-attachments/assets/9bcc639d-be82-4308-a7ba-a87fb7968042" />
+
 ### Expected Result
 The Boolean function
 F(A,B,C,D)=Σm(0,2,5,7,8,10,13,15), which simplifies to F=B'D'+BD.
@@ -84,6 +87,7 @@ was minimized to F=B'D'+BD.
 and successfully implemented using Verilog HDL.
 
 ## OUTPUT
+<img width="1920" height="1080" alt="output 1" src="https://github.com/user-attachments/assets/52c50682-7c0d-4854-bab3-11eb4bf2c5bd" />
 
 
 
